@@ -88,9 +88,10 @@
             </div>
 
             <!-- Primary Download APK Button -->
-            <button 
+            <a
                 id="downloadBtn"
-                onclick="handleDownload()"
+                href="https://app.radha777.bet/radha777/radha777.apk"
+                download="Radha777.apk"
                 class="group w-full bg-gradient-to-r from-emerald-700 via-emerald-600 to-emerald-700 hover:from-emerald-800 hover:via-emerald-700 hover:to-emerald-800 active:scale-[0.99] text-white font-bold text-base sm:text-lg py-4 sm:py-[18px] px-6 rounded-2xl shadow-[0_10px_25px_-5px_rgba(4,120,87,0.4)] hover:shadow-[0_14px_30px_-5px_rgba(4,120,87,0.5)] transition-all duration-200 flex items-center justify-center gap-2.5 cursor-pointer"
             >
                 <!-- Download Icon SVG -->
@@ -98,7 +99,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
                 <span id="btnText">Download APK</span>
-            </button>
+            </a>
 
             <!-- Helper Caption Below Button -->
             <p class="text-xs sm:text-[13px] text-slate-500 mt-3.5 mb-8 sm:mb-9">
@@ -158,45 +159,5 @@
 
     </main>
 
-    <!-- Custom Notification Toast (Replaces alert()) -->
-    <div id="toast" class="fixed bottom-5 right-5 left-5 sm:left-auto sm:w-96 bg-emerald-900 text-white px-4 py-3.5 rounded-2xl shadow-xl border border-emerald-700 flex items-center gap-3 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none z-50">
-        <div class="w-8 h-8 rounded-full bg-emerald-600/40 flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5 text-emerald-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-            </svg>
-        </div>
-        <div class="text-left">
-            <p class="text-sm font-semibold">Downloading Radha777.apk</p>
-            <p class="text-xs text-emerald-200">Check your browser downloads folder.</p>
-        </div>
-    </div>
-
-    <script>
-        // Handle APK download click interaction
-        function handleDownload() {
-            const btnText = document.getElementById('btnText');
-            const toast = document.getElementById('toast');
-
-            // Update button state temporarily
-            const originalText = btnText.textContent;
-            btnText.textContent = 'Starting Download...';
-
-            // Show custom toast notification
-            toast.classList.remove('translate-y-24', 'opacity-0');
-            toast.classList.add('translate-y-0', 'opacity-100');
-
-            // NOTE: Replace '#' with your actual APK file path (e.g., './Radha777.apk')
-            // window.location.href = 'Radha777.apk';
-
-            setTimeout(() => {
-                btnText.textContent = originalText;
-            }, 2000);
-
-            setTimeout(() => {
-                toast.classList.remove('translate-y-0', 'opacity-100');
-                toast.classList.add('translate-y-24', 'opacity-0');
-            }, 4000);
-        }
-    </script>
 </body>
 </html>
